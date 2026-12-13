@@ -97,6 +97,7 @@ convention = "google"
 ignore-decorators = ["typing.overload"]
 
 [tool.ruff.format]
+exclude = ["*.md"]
 indent-style = "space"
 quote-style = "double"
 
